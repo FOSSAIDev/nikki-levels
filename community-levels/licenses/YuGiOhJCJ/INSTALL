@@ -1,0 +1,3 @@
+Just copy the .nl files into your nikki-free-levels directory :
+$ cp *.nl ~/.nikki-free-levels/
+Then run the game.

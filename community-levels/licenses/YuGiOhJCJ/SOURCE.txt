@@ -1,0 +1,13 @@
+Pack: nikki-free-levels-YuGiOhJCJ-20110905.tar.xz
+Author: YuGiOhJCJ <yugiohjcj@1s.fr> (http://yugiohjcj.1s.fr/)
+Source: https://sourceforge.net/projects/nikki-yugiohjcj/
+Download: https://sourceforge.net/projects/nikki-yugiohjcj/files/nikki-free-levels-YuGiOhJCJ-20110905.tar.xz/download
+Date: 2011-05-09
+License: GNU General Public License version 3.0 (GPLv3) — see COPYING in this directory
+MD5: ee3eb134d8e86ef161e219d37c04ef1b
+SHA-256: e1edfc7bd529f2a6dfd35b0ef7201287f33182715f5c453a6939b7641ff2f7cc
+
+Notes:
+- The archive contained only the 10 .nl level files plus AUTHORS, COPYING, INSTALL, and README (no music or sound files).
+- The accompanying .nl.meta files in community-levels/ were generated from the level files so modern Nikki and the Robots releases can load and display metadata (levelName, author, basedOn, numberOfBatteries).
+- These 10 levels are NOT licensed under CC-BY-3.0; they remain under GPLv3 (see COPYING).
